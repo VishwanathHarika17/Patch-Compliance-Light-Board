@@ -1,0 +1,64 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patch Compliance Light Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Patch Compliance Light Board</h1>
+        <p>AWS Systems Manager | Server Patch Monitoring</p>
+    </header>
+
+    <main>
+        <section class="summary">
+            <div class="card">
+                <h3>Total Servers</h3>
+                <p id="total">3</p>
+            </div>
+            <div class="card">
+                <h3>Compliant</h3>
+                <p id="compliant">1</p>
+            </div>
+            <div class="card">
+                <h3>Pending</h3>
+                <p id="pending">1</p>
+            </div>
+            <div class="card">
+                <h3>Noncompliant</h3>
+                <p id="noncompliant">1</p>
+            </div>
+        </section>
+
+        <section class="board">
+            <h2>Server Compliance Status</h2>
+
+            <div class="server">
+                <h3>Server 1</h3>
+                <div id="led1" class="led green"></div>
+                <p id="status1">COMPLIANT</p>
+            </div>
+
+            <div class="server">
+                <h3>Server 2</h3>
+                <div id="led2" class="led yellow"></div>
+                <p id="status2">PENDING</p>
+            </div>
+
+            <div class="server">
+                <h3>Server 3</h3>
+                <div id="led3" class="led red"></div>
+                <p id="status3">NONCOMPLIANT</p>
+            </div>
+        </section>
+
+        <button id="refreshBtn">Refresh Status</button>
+        <p id="updated">Demo data — not connected to AWS yet.</p>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
